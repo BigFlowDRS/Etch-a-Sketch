@@ -1,0 +1,21 @@
+body{
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    height: 80vh; 
+    aspect-ratio: 1/1;
+}
+
+.box{
+    flex: 1 1 6.25%;
+    height: calc(80vh / 16);
+    margin: 0;
+    opacity :0;
+    padding: 0;
+    border: .03em solid black;
+    box-sizing: border-box;
+}
